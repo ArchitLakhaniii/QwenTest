@@ -1,0 +1,5 @@
+Qwen[[:space:]]Test/sequence/rna-protein-binding-signal/public/train.csv filter=lfs diff=lfs merge=lfs -text
+Qwen[[:space:]]Test/sequence/isoform-expression/public/sequences/rna_sequences.fasta filter=lfs diff=lfs merge=lfs -text
+Qwen[[:space:]]Test/sequence/rna-protein-binding-signal/public/test.csv filter=lfs diff=lfs merge=lfs -text
+Qwen[[:space:]]Test/sequence/remote-homology-detection/public/cath-domain-seqs.fa filter=lfs diff=lfs merge=lfs -text
+Qwen[[:space:]]Test/sequence/isoform-expression/public/train.csv filter=lfs diff=lfs merge=lfs -text
