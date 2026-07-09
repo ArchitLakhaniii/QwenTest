@@ -1,0 +1,8 @@
+{
+  "experiment_id": "exp001",
+  "best_alpha": 10.0,
+  "cv_pearson_r": 0.9057629704475403,
+  "oof_pearson_r": 0.9060239634187489,
+  "n_folds": 5,
+  "feature_count": 2
+}
