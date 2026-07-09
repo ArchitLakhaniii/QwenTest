@@ -1,0 +1,22 @@
+{
+  "experiment_id": "exp001",
+  "name": "Ridge Baseline - Tissue + Gene Mean",
+  "hypothesis": "Tissue identity combined with gene-specific baseline expression can achieve meaningful Pearson correlation",
+  "model_type": "Ridge Regression",
+  "features": [
+    "tissue_onehot (68 features)",
+    "gene_mean_expression (1 feature)"
+  ],
+  "validation": {
+    "strategy": "GroupKFold",
+    "n_splits": 5,
+    "group_by": "gene_id"
+  },
+  "hyperparameters": {
+    "alpha": "cross-validated [0.01, 0.1, 1.0, 10.0, 100.0]"
+  },
+  "metric": "Pearson Correlation",
+  "seed": 42,
+  "created_by": "implementation-agent",
+  "plan_file": "work/plans/idea_plan_exp001.md"
+}
